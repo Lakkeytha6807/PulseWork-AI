@@ -1,0 +1,218 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:black;
+}
+body{
+    height:100vh;
+    width: 100%;
+    background: #EEAECA;
+background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+}
+header{
+    height: 80px;
+    width: 100%;
+    background-color: white;
+    display:flex;
+    justify-content: space-between;
+    position: fixed;
+    z-index: 1;
+}
+h1{
+    font-size: 40px;
+    padding:10px;
+    color:black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ul{
+    display: flex;
+    gap:50px;
+    font-size: 20px;
+    font-weight: 50p;
+    list-style-type: none;
+    padding:18px;
+}
+#home{
+    height: 90vh;
+    width: 100%;
+    background-color: yellow;
+}
+video{
+    height: 100%;
+    width: 100%;
+    background-color: violet;
+    object-fit: cover;
+}
+#about{
+    height: 500px;
+    width: 100%;
+    /*background-color: beige;*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 300px;
+    
+}
+.poster{
+    height: 450px;
+    width: 300px;
+    /*background-color: green;*/
+    border-radius: 20px;
+}
+.info{
+    height: 450px;
+    width: 450px;
+    /*background-color:violet;*/
+    border-radius: 20px;
+}
+img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.poster:hover{
+    box-shadow: 0 0 30px yellow;
+    border-radius: 20px;
+}
+h2{
+    text-align: center;
+    font-size: 30px;
+    padding: 5px;
+}
+p{
+    padding: 5px;
+    font-size: 20px;
+    letter-spacing: 1px;
+    text-align: center;
+}
+#cast{
+    height: 500px;
+    width: 100%;
+   background: #e673a4;
+background: radial-gradient(circle, rgba(230, 115, 164, 1) 0%, rgba(148, 187, 233, 1) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.actor{
+    height: 400px;
+    width: 400px;
+    background-color: white;
+}
+.pics{
+    height: 60%;
+    width: 100%;
+   background: #c6afe3;
+background: radial-gradient(circle, rgba(198, 175, 227, 1) 68%, rgba(154, 122, 240, 1) 100%);
+    position: relative;
+}
+.bp{
+    position: absolute;
+    left: 0px;
+    opacity:0;
+}
+.pics:hover .bp{
+    opacity: 1;
+    transition: 1s;
+}
+h3{
+    text-align: center;
+    
+}
+button{
+    height: 40px;
+    width: 100%;
+    font-size: 20px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    background-color: black;
+}
+#songs{
+    height: 1050px;
+    width: 100%;
+  background: #e094b8;
+background: radial-gradient(circle, rgba(224, 148, 184, 1) 0%, rgba(148, 187, 233, 1) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+.song1{
+    height: 500px;
+    width: 400px;
+    box-shadow: 0 0 30px yellow;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    gap: 10px;
+}
+.song1 img{
+    height: 280px;
+    width: 280px;
+    object-fit: cover;
+}
+.download-btn{
+    height: 40px;
+    width: 100%;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    font-size: 20px;
+    cursor: pointer;
+}
+.song1 audio{
+    width: 100%;
+}
+#footer{
+    height: 150px;
+    width: 100%;
+   background-color: #24152F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#footer h2{
+    color: #C8A2C8;
+    font-size: 25px;
+    margin-top: 15px;
+}
+.footer-text{
+    color: white;
+    font-size: 18px;
+}
+.social-icons{
+    display: flex;
+    gap: 30px;
+    margin-bottom: 10px;
+}
+.social-icons a{
+    color: white;
+    font-size: 30px;
+    text-decoration: none;
+}
+.social-icons i{
+    color: #C8A2C8;
+    font-size: 40px;
+}
+.footer-links{
+    display: flex;
+    gap: 25px;
+}
+.footer-links a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+.copyright{
+    color: gray;
+    font-size: 14px;
+    margin-top: 8px;
+}
